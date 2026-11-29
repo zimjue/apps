@@ -129,34 +129,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jzapps.app/liquiditypulse/privacy.html"/>
   </url>
   <url>
-    <loc>https://jzapps.app/depotpilot/</loc>
-    <lastmod>2026-07-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jzapps.app/depotpilot/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jzapps.app/depotpilot/index-de.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jzapps.app/depotpilot/"/>
-  </url>
-  <url>
-    <loc>https://jzapps.app/depotpilot/index-de.html</loc>
-    <lastmod>2026-07-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jzapps.app/depotpilot/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jzapps.app/depotpilot/index-de.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jzapps.app/depotpilot/"/>
-  </url>
-  <url>
-    <loc>https://jzapps.app/depotpilot/privacy.html</loc>
-    <lastmod>2026-07-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jzapps.app/depotpilot/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jzapps.app/depotpilot/datenschutz.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jzapps.app/depotpilot/privacy.html"/>
-  </url>
-  <url>
-    <loc>https://jzapps.app/depotpilot/datenschutz.html</loc>
-    <lastmod>2026-07-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jzapps.app/depotpilot/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jzapps.app/depotpilot/datenschutz.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jzapps.app/depotpilot/privacy.html"/>
-  </url>
-  <url>
     <loc>https://jzapps.app/myvideospace/</loc>
     <lastmod>2026-07-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://jzapps.app/myvideospace/"/>

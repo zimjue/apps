@@ -35,7 +35,6 @@ Diese Datei wird von Codex automatisch gelesen und beschreibt Struktur, Kontext 
 ├── sitemap.xml
 ├── robots.txt
 ├── assets/                 ← Bilder, SVG
-├── depotpilot/             ← App-Preview
 ├── erfolgsjournal/         ← App-Landingpage
 ├── fitnessgoals/
 ├── vitacore/
@@ -51,7 +50,6 @@ Diese Datei wird von Codex automatisch gelesen und beschreibt Struktur, Kontext 
 |---|---|---|
 | LiquidityPulse | /liquiditypulse/ | id6760768700 |
 | MoneyMindShift | /moneymindshift/ | id6767275029 |
-| DepotPilot | /depotpilot/ | Preview / Interessenliste |
 | MyVideoSpace | /myvideospace/ | id6760615103 |
 | Erfolgsjournal | /erfolgsjournal/ | id6760969693 |
 | Lebensrad | /lebensrad/ | id6759198208 |
@@ -61,12 +59,13 @@ Diese Datei wird von Codex automatisch gelesen und beschreibt Struktur, Kontext 
 Lokaler App-Stand aus den Xcode-Projekten:
 - LiquidityPulse: Version 2.1, Bundle-ID `de.jzapps.liquiditypulse`
 - MoneyMindShift: Version 1.0, Bundle-ID `de.jzapps.moneymind`
-- DepotPilot: Version 1.0, Bundle-ID `de.jzapps.depotpilot`, Preview/Interessentenliste
 - MyVideoSpace: Version 2.1, Bundle-ID `JZ.MyVideoSpace`
 - Erfolgsjournal: Version 1.0, Bundle-ID `de.jzapps.erfolgsjournal`
 - Lebensrad: Version 1.4, Bundle-ID `de.jzapps.lebensrad`
 - FitnessGoals: Version 1.3, Bundle-ID `JZ.FitnessGoals`
 - VitaCore AI: Version 1.0, Bundle-ID `de.jzapps.vitacore`, Preview
+
+DepotPilot wurde am 29.11.2026 vollständig von der Website entfernt (nicht im App Store, Weiterentwicklung offen). Die alten Seiten liegen in der Git-Historie (Commit vor der Entfernung).
 
 LiquidityPulse hat zusätzlich eine eigene Website: liquiditypulse.net — gehostet und betrieben über **Cloudflare Workers** (separates Projekt, nicht in diesem Repo)
 
